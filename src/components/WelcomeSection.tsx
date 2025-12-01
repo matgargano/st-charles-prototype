@@ -36,7 +36,8 @@ export default function WelcomeSection() {
                   only for academic success but for lives of purpose and service.
                 </p>
                 <div className="mt-6 pt-6 border-t border-gray-300">
-                  <p className="font-semibold text-gray-900">Principal</p>
+                  <p className="text-gray-600">JC Kiernan, Principal</p>
+                  
                   <p className="text-gray-600">St. Charles School</p>
                 </div>
               </div>
